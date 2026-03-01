@@ -207,12 +207,7 @@ def plotly_dark_layout():
 with st.sidebar:
     st.markdown("### 🛡️ UPI Fraud ANN Lab")
     st.markdown('<div class="section-header">Dataset</div>', unsafe_allow_html=True)
-    csv_path = st.text_input(
-        "CSV File Path",
-        value="PS_20174392719_1491204439457_log.csv",
-        help="Paste the full path to your CSV dataset file"
-    )
-
+    csv_path = "sample_fraud_data.csv"
     st.markdown('<div class="section-header">ANN Architecture</div>', unsafe_allow_html=True)
     hidden_layers = st.slider("Hidden Layers", 1, 6, 3)
 
